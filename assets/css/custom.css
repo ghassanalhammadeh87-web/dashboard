@@ -1,0 +1,8 @@
+/* flex items class  dir column*/
+.g-flex-center-dir-col{display: flex;flex-direction: column; justify-content: center;align-items: center;}
+.g-flex-between-dir-col{display: flex;flex-direction:column;justify-content:  space-between;align-items: center;}
+
+/* flex items class row*/
+.g-flex-center{display: flex; justify-content: center;align-items: center;}
+.g-flex-between{display: flex;justify-content: space-between;align-items: center;}
+/*  */

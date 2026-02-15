@@ -1,0 +1,59 @@
+/* 
+<div class="toollip">
+        Hover Me
+        <span class="toollip-text">
+            This is a custom toollip with somooth animation
+        </span>
+    </div>
+ */
+ .father-toollip{
+    height:100vh;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.toollip{
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+    background-color:#0B5ED7 ;
+    color: white;
+    padding: 6px 18px;
+    border-radius: 8px;
+    font-size:16px ;
+}
+.toollip .toollip-text{
+    visibility: hidden;
+    opacity: 0;
+    width: 180px;
+    background: var(--main-color);
+    background: #0B5ED7;
+    color: #fff;
+    text-align: center;
+    padding:8px ;
+    border-radius: 6px;
+    position: absolute;
+    bottom: 130%;
+    transform: translateX(50%);
+    transition: opacity 0.3s;
+    font-size: 14px;
+}
+.toollip .toollip-text::after{
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translatex(-50%);
+    border-width: 6px;
+    border-style: solid;
+    border-color: #333 transparent transparent transparent;
+
+}
+.toollip:hover .toollip-text{
+    visibility: visible;
+    opacity: 0.8;
+}

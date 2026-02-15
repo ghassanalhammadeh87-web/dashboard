@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المدونة</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="assets/css/bs.css">
+    <link rel="stylesheet" href="assets/css/toollip.css">
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.ckeditor.com/ckeditor5/47.1.0/ckeditor5.css">
+
+</head>
+<body>
+
+    <div class="main-wrapper">
+
+        <nav class="fixed-top ">
+            <header class="header d-flex justify-content-between">
+                
+                
+                
+                <div class="right-header d-flex justify-content-between align-items-center gap-3">
+                    <div class="logo d-none d-md-block">
+                        <a href="/">لوحة تحكم المتجر</a>
+                    </div>
+                    <div class="px-3">
+                        <a href="#"><i class="fa-solid fa-chart-bar" id="sidebar-toggle"></i></a>
+                    </div>
+                    <form class="d-none d-md-block" action="" name="" id="">
+                        <input type="text" class="form-control" placeholder="للبحث عن منتج هنا ">
+                    </form>
+
+                </div>
+                
+                
+                 
+                <div class="left-header d-flex justify-content-between gap-3 align-items-center">
+                    <div class="icons d-flex gap-3">
+                        
+                        <a href="#"class="position-relative comment"><i class="fa-regular fa-comment"></i></a>
+                        <a href="#"class="position-relative envelope"><i class="fa-regular fa-envelope "></i></a>
+                        <a href="#" class="position-relative bell"><i class="fa-regular fa-bell"></i></a>
+                        <a href="#"class="position-relative phone"><i class="fa-solid fa-phone fa-shake"></i></a>
+                        
+                    </div>
+
+                    <div class="avatar">
+                        <a href="profile-user.html"><img src="assets/images/avatar.png" width="50px" alt=""></a>
+                    </div>
+
+                    <a data-bs-toggle="offcanvas" href="#customer-online"><i class="fa-solid fa-bars-staggered active-user"></i></a>
+
+                </div>
+            
+            </header>
+        </nav>
+
+        <div class="sidebar" id="sidebar">
+            <div class="profile">
+                <img width="60px" src="assets/images/avatar.png" alt="">
+                <h3>غسان الحمادة</h3>
+
+            </div>
+            <ul class="ul-sidebar">
+
+              <li class=" mb-1">
+                    <i class="fa-solid fa-house-user fs-5"></i>
+                    <a href="index.html">الصفحة الرئيسية</a>
+                </li>
+                <li class="active mb-1">
+                    <i class="fa-solid fa-pager fs-5"></i>
+                    <a href="blog.html">المدونة</a>
+                </li>
+                <li class="mb-1">
+                    <i class="fa-solid fa-pager fs-5"></i>
+                    <a href="pagelist.html">الصفحات</a>
+                </li>
+                
+                <li class="mb-1">
+                    <i class="fa-brands fa-product-hunt fs-5"></i>
+                    <a href="/">المنتجات</a>
+                </li>
+                <li class="mb-1">
+                    <i class="fa-solid fa-layer-group fs-5"></i>
+                    <a href="category.html">التصنيفات</a>
+                </li>
+                <li class="mb-1">
+                    <i class="fa-solid fa-users fs-5"></i>
+                    <a href="customers.html">العملاء</a>
+                </li>
+                <li class="mb-1">
+                    <i class="fa-solid fa-bag-shopping fs-5"></i>
+                    <a href="orders.html">الطلبات</a>
+                </li>
+                <li class="mb-1">
+                    <i class="fa-solid fa-location-dot fs-5"></i>
+                    <a href="location.html">الموقع</a>
+                </li>
+                <li class="mb-1">
+                    <i class="fa-regular fa-credit-card fs-5"></i>
+                    <a href="payments.html">الدفعات</a>
+                </li>
+                
+                <li class="mb-1">
+                    <i class="fa-solid fa-user fs-5"></i>
+                    <a href="users.html">المستخدمين</a>
+                </li>
+                <li class="mb-1">
+                    <i class="fa-solid fa-gear fs-5"></i>
+                    <a href="setting.html">الإعدادات</a>
+                </li>
+                
+                
+                
+               
+            </ul>
+        </div>
+
+
+        <div class="content" id="content">
+
+
+            <div class="content-inner">
+                <div class="container-fluid">
+                    
+                    
+                    
+                    <!-- add post -->
+                    <div class="row">
+                        <div class="col">
+                            
+                            <div class="card my-2 p-3">
+                                <a href="blog.html" type="button" class="btn btn-primary btn-sm w-25">عودة</a>
+                                <h3>تعديل منشور</h3>
+                                <form action="">
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <label for="" class="form-label">عنوان المقال</label>
+                                            <input type="text" class="form-control" placeholder="أدخل عنوان المقال">
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="" class="form-label">الأسم اللطيف</label>
+                                            <input type="text" class="form-control" placeholder="أدخل الأسم اللطيف">
+                                        </div>
+                                    </div>
+                                    <div class="row mt-3">
+                                        <div class="col-md-6">
+                                            <label for="" class="form-label">التصنيف</label>
+                                            <select class="form-select " aria-label="Default select example">
+                                                <option selected disabled>الرجاء إدخال الصنف</option>
+                                                <option value="1">إلكترون</option>
+                                                <option value="2">طاقة بديلة</option>
+                                                <option value="3">تطبيقات ذكية</option>
+                                                <option value="">option2</option>
+                                                <option value="">option3</option>
+                                                <option value="">option4</option>
+                                                <option value="">option5</option>
+                                                <option value="">option6</option>
+                                              </select>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="" class="form-label">الكلمات المفتاحية</label>
+                                            <select class="js-example-basic-multiple form-select" name="states[]" multiple="multiple">
+                                                <option value="AL">Alabama</option>
+                                                <option value="WY">Wyoming</option>
+                                                <option value="WY">Wyoming</option>
+                                                <option value="WY">Wyoming</option>
+                                                <option value="WY">Wyoming</option>
+                                                <option value="WY">Wyoming</option>
+                                                <option value="WY">Wyoming</option>
+                                              </select>
+                                        </div>
+                                    </div>
+                                    <div class="row mt-3">
+                                        <div class="col-md-6">
+                                            <div class="mb-3">
+                                                <label for="formFile" class="form-label">تحميل صورة المقال</label>
+                                                <input class="form-control" type="file" id="formFile">
+                                            </div> 
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="mb-3">
+                                                <label for="formFile" class="form-label">تحميل الصورة المصغرة</label>
+                                                <input class="form-control" type="file" id="formFile">
+                                            </div> 
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <textarea class="form-control"  name="" id="editor" cols="30" rows="10"></textarea>
+                                    </div>
+                                </form>
+
+
+                            </div>
+
+
+
+                        </div>
+                        
+                    </div>
+
+
+
+
+
+
+
+
+
+
+
+                    <!-- footer -->
+                    <div class="row">
+                        <div class="col">
+                            <div class="card my-2 pt-2">
+                                <p class="text-center">جميع الحقوق محفوظة بواسطة جوجل<span>&copy</span></p>
+
+                            </div>
+                        </div>
+                       
+                    </div>
+
+                </div>
+            </div>
+            
+            
+        </div>
+
+    </div>
+
+
+<!-- delete customer -->
+  <div class="modal fade" id="delete-post" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalLabel">حذف المنشور  </h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+            <form action="">
+                <div class="alert alert-danger"> 
+                    هل تريد بالفعل حذف المنشور 
+                </div>
+            </form>
+           
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-danger" data-bs-dismiss="modal">إغلاق</button>
+          <button type="button" class="btn btn-primary">حذف المنشور </button>
+        </div>
+      </div>
+    </div>
+  </div>
+<!-- delete customer -->
+
+
+  <!-- offcanvas online customers -->
+   
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="customer-online" aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="offcanvasExampleLabel">العملاء النشطين</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="alert alert-success">
+        قائمة بالعملاء النشطين على الموقع
+      </div>
+
+      <div class="customers-online g-flex-between gap-1 p-2 mb-1">
+        <div class="avatar-info g-flex-center-dir-col position-relative pag-1">
+          <div style="width:10px; height:10px;top: 0;right:10px;" class="spinner-grow text-success position-absolute" role="status">
+            <span class="visually-hidden"></span>
+          </div>
+          <img src="assets/images/avatar.png" alt="">
+          <h4>غسان الحمادة</h4>
+        </div>
+
+        <div class="contact-info g-flex-between gap-3">
+          <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+
+      </div>
+      <div class="customers-online g-flex-between gap-1 p-2 mb-1">
+        <div class="avatar-info g-flex-center-dir-col position-relative pag-1">
+          <div style="width:10px; height:10px;top: 0;right:10px;" class="spinner-grow text-success position-absolute" role="status">
+            <span class="visually-hidden"></span>
+          </div>
+          <img src="assets/images/avatars/avatar (1).png" alt="">
+          <h4>حسام الحمادة</h4>
+        </div>
+
+        <div class="contact-info g-flex-between gap-3">
+          <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+
+      </div>
+      <div class="customers-online g-flex-between gap-1 p-2 mb-1">
+        <div class="avatar-info g-flex-center-dir-col position-relative pag-1">
+          <div style="width:10px; height:10px;top: 0;right:10px;" class="spinner-grow text-success position-absolute" role="status">
+            <span class="visually-hidden"></span>
+          </div>
+          <img src="assets/images/avatars/avatar (2).png" alt="">
+          <h4>عمار الحمادة</h4>
+        </div>
+
+        <div class="contact-info g-flex-between gap-3">
+          <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+
+      </div>
+      <div class="customers-online g-flex-between gap-1 p-2 mb-1">
+        <div class="avatar-info g-flex-center-dir-col position-relative pag-1">
+          <div style="width:10px; height:10px;top: 0;right:10px;" class="spinner-grow text-success position-absolute" role="status">
+            <span class="visually-hidden"></span>
+          </div>
+          <img src="assets/images/avatars/avatar (3).png" alt="">
+          <h4>عماد الحمادة</h4>
+        </div>
+
+        <div class="contact-info g-flex-between gap-3">
+          <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+
+      </div>
+      <div class="customers-online g-flex-between gap-1 p-2 mb-1">
+        <div class="avatar-info g-flex-center-dir-col position-relative pag-1">
+          <div style="width:10px; height:10px;top: 0;right:10px;" class="spinner-grow text-success position-absolute" role="status">
+            <span class="visually-hidden"></span>
+          </div>
+          <img src="assets/images/avatars/avatar (4).png" alt="">
+          <h4>محمود الحمادة</h4>
+        </div>
+
+        <div class="contact-info g-flex-between gap-3">
+          <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+  <!-- offcanvas online customers -->
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <script src="assets/js/datatables.js"></script>
+    <script src="assets/js/charts.js"></script>
+    <script src="assets/js/bs.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <script>
+        $(document).ready(function() {
+        $('.js-example-basic-multiple').select2({
+            tags:true,
+            maximumSelectionLength: 3,
+        });
+        });
+    </script>
+<!-- ckEditor not active -->
+    <!-- <script src="https://cdn.ckeditor.com/ckeditor5/47.1.0/ckeditor5.umd.js"></script>
+    <script>
+		const {
+			ClassicEditor,
+			Essentials,
+			Bold,
+			Italic,
+			Font,
+			Paragraph
+		} = CKEDITOR;
+
+		ClassicEditor
+			.create( document.querySelector( '#editor' ), {
+				licenseKey: '<YOUR_LICENSE_KEY>', // Create a free account on https://portal.ckeditor.com/checkout?plan=free
+				plugins: [ Essentials, Bold, Italic, Font, Paragraph ],
+				toolbar: [
+					'undo', 'redo', '|', 'bold', 'italic', '|',
+					'fontSize', 'fontFamily', 'fontColor', 'fontBackgroundColor'
+				]
+			} )
+				.then( editor => {
+					window.editor = editor;
+				} )
+				.catch( error => {
+					console.error( error );
+				} );
+		</script> -->
+
+
+        <!-- ckEditor active -->
+
+
+        <script type="importmap">
+            {
+               "imports": {
+                "ckeditor5": "https://cdn.ckeditor.com/ckeditor5/43.3.1/ckeditor5.js",
+                        "ckeditor5/": "https://cdn.ckeditor.com/ckeditor5/43.3.1/"
+                 }
+             }
+
+        </script>
+
+            <script type="module">
+                import {
+                    ClassicEditor,
+                    Essentials,
+                    Bold,
+                    Italic,
+                    Underline,
+                    Strikethrough,
+                    Subscript,
+                    Superscript,
+                    Font,
+                    Paragraph,
+                    CodeBlock,
+                    Link,
+                    List,
+                    Image,
+                    ImageToolbar,
+                    ImageCaption,
+                    ImageStyle,
+                    ImageResize,
+                    Table,
+                    TableToolbar,
+                    MediaEmbed,
+                    BlockQuote,
+                    Alignment,
+                    Highlight,
+                    RemoveFormat,
+                    Heading,
+                    TodoList,
+                    Indent,
+                    IndentBlock
+                } from 'ckeditor5';
+
+                ClassicEditor
+                    .create(document.querySelector('#editor'), {
+                        plugins: [
+                            Essentials, Bold, Italic, Underline, Strikethrough, Subscript, Superscript, Font, Paragraph, CodeBlock,
+                            Link, List, Image, ImageToolbar, ImageCaption, ImageStyle, ImageResize, Table, TableToolbar,
+                            MediaEmbed, BlockQuote, Alignment, Highlight, RemoveFormat, Heading, TodoList, Indent, IndentBlock
+                        ],
+                        toolbar: {
+                            items: [
+                                'undo', 'redo',
+                                '|',
+                                'heading',
+                                '|',
+                                'fontfamily', 'fontsize', 'fontColor', 'fontBackgroundColor',
+                                '|',
+                                'bold', 'italic', 'underline', 'strikethrough', 'subscript', 'superscript', 'code',
+                                '|',
+                                'link', 'uploadImage', 'blockQuote', 'codeBlock',
+                                '|',
+                                'alignment',
+                                '|',
+                                'bulletedList', 'numberedList', 'todoList', 'outdent', 'indent',
+                                '|',
+                                'insertTable', 'mediaEmbed',
+                                '|',
+                                'highlight', 'removeFormat'
+                            ],
+                            shouldNotGroupWhenFull: true
+                        },
+                        image: {
+                            toolbar: [
+                                'imageTextAlternative', 'toggleImageCaption', 'imageStyle:inline', 'imageStyle:block', 'imageStyle:side', 'linkImage'
+                            ]
+                        },
+                        table: {
+                            contentToolbar: ['tableColumn', 'tableRow', 'mergeTableCells', 'tableProperties', 'tableCellProperties']
+                        },
+                        language: {
+                            lnguage: 'ar',
+                            languageDirection: 'rtl'
+                        }
+                    })
+                    .then(editor => {
+                        console.log('Editor was initialized', editor);
+                    })
+                    .catch(error => {
+                        console.error(error);
+                    });
+            </script>
+
+
+
+
+
+
+</body>
+</html>

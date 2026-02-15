@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DashBoard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- <link rel="stylesheet" href="assets/css/datatables.css"> -->
+    <!-- <link rel="stylesheet" href="assets/css/all.min.css"> -->
+    <link rel="stylesheet" href="assets/css/bs.css">
+    <link rel="stylesheet" href="assets/css/toollip.css">
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div id="loader">
+      <img src="assets/images/my-loader.svg" alt="loader image">
+    </div>
+    <div class="main-wrapper">
+
+        <nav class="fixed-top ">
+            <header class="header d-flex justify-content-between">
+                
+                
+                
+                <div class="right-header d-flex justify-content-between align-items-center gap-3">
+                    <div class="logo d-none d-md-block">
+                        <a href="index.html">لوحة تحكم المتجر</a>
+                    </div>
+                    <div class="px-3">
+                        <a href="#"><i class="fa-solid fa-chart-bar" id="sidebar-toggle"></i></a>
+                    </div>
+                    <form class="d-none d-md-block" action="" name="" id="">
+                        <input type="text" class="form-control" placeholder="للبحث عن منتج هنا ">
+                    </form>
+
+                </div>
+                
+                
+                 
+                <div class="left-header d-flex justify-content-between gap-3 align-items-center">
+                    <div class="icons d-flex gap-3">
+
+                        
+                        <div class="messages-container-chat position-relative" id="messages-container-chat">
+                          <i class="fa-regular fa-comment comment"></i>
+                          <ul class="messages-area messages-area-chat position-absolute text-center" id="messages-area-chat">
+                            <div class="message-header">
+                              <h3>الرسائل الواردة مؤخرا</h3>
+                            </div>
+                            <li class="g-flex-between gap-1">
+                              <div class="item-menu-right g-flex-center gap-3">
+                                <img src="assets/images/avatars/avatar (1).png" alt="">
+                                <h4>عمار الحمادة</h4>
+                                <h3 style="font-size: 12px;" class="text-primary">منذ دقيقتين</h3>
+
+                              </div>
+                              <div>
+                                <i class="fa-solid fa-comment "></i>
+                              </div>
+                            </li>
+                            <li class="g-flex-between gap-1">
+                              <div class="item-menu-right g-flex-center gap-3">
+                                <img src="assets/images/avatars/avatar (2).png" alt="">
+                                <h4>محمود الحمادة</h4>
+                                <h3 style="font-size: 12px;" class="text-primary">منذ ساعة</h3>
+
+                              </div>
+                              <div>
+                                <i class="fa-solid fa-comment "></i>
+                              </div>
+                            </li>
+                            <li class="g-flex-between gap-2">
+                              <div class="item-menu-right g-flex-center gap-3">
+                                <img src="assets/images/avatars/avatar (3).png" alt="">
+                                <h4>حسان الحمادة</h4>
+                                <h3 style="font-size: 12px;" class="text-warning">منذ يوم</h3>
+
+                              </div>
+                              <div>
+                                <i class="fa-solid fa-comment"></i>
+                              </div>
+                            </li>
+                            <li class="g-flex-between gap-5">
+                              <div class="item-menu-right g-flex-center gap-3">
+                                <img src="assets/images/avatars/avatar (4).png" alt="">
+                                <h4>مهند الحمادة</h4>
+                                <h3 style="font-size: 12px;" class="text-danger">منذ يومين</h3>
+                              </div>
+                              <div>
+                                <i class="fa-solid fa-comment "></i>
+                              </div>
+                            </li>
+                            
+                            
+                            <a href="#messenger.html">كافة الرسائل</a>
+                          </ul>
+                        </div>
+
+                        <div class="messages-container position-relative" id="messages-container">
+                          <i class="fa-regular fa-envelope envelope"></i>
+                          <ul class="messages-area position-absolute text-center" id="messages-area">
+                            <div class="message-header">
+                              <h3>البريد الواردة مؤخرا</h3>
+                            </div>
+                            <li class="g-flex-between gap-1">
+                              <div class="item-menu-right g-flex-center gap-3">
+                                <img src="assets/images/avatars/avatar (1).png" alt="">
+                                <h4>عمار الحمادة</h4>
+                                <h5 style="font-size: 12px;" class="text-primary">منذ دقيقتين</h5>
+
+                              </div>
+                              <div>
+                                <i class="fa-solid fa-envelope-open "></i>
+                              </div>
+                            </li>
+                            <li class="g-flex-between gap-1">
+                              <div class="item-menu-right g-flex-center gap-3">
+                                <img src="assets/images/avatars/avatar (2).png" alt="">
+                                <h4>محمود الحمادة</h4>
+                                <h5 style="font-size: 12px;" class="text-primary">منذ ساعة</h5>
+
+                              </div>
+                              <div>
+                                <i class="fa-solid fa-envelope-open "></i>
+                              </div>
+                            </li>
+                            <li class="g-flex-between gap-2">
+                              <div class="item-menu-right g-flex-center gap-3">
+                                <img src="assets/images/avatars/avatar (3).png" alt="">
+                                <h4>حسان الحمادة</h4>
+                                <h5 style="font-size: 12px;" class="text-warning">منذ يوم</h5>
+
+                              </div>
+                              <div>
+                                <i class="fa-solid fa-envelope-open"></i>
+                              </div>
+                            </li>
+                            <!-- <li class="g-flex-between gap-5">
+                              <div class="item-menu-right g-flex-center gap-3">
+                                <img src="assets/images/avatars/avatar (4).png" alt="">
+                                <h4>مهند الحمادة</h4>
+                                <h3 style="font-size: 12px;" class="text-danger">منذ يوم</h3>
+                              </div>
+                              <div>
+                                <i class="fa-solid fa-envelope-open "></i>
+                              </div>
+                            </li> -->
+                            
+                            
+                            <a href="#messenger.html">كافة الرسائل</a>
+                          </ul>
+                        </div>
+
+                        <div class="messages-container-chat position-relative" id="messages-container-bell">
+                          <i class="fa-regular fa-bell bell"></i>
+                          <ul class="messages-area messages-area-bell position-absolute text-center" id="messages-area-bell">
+                            <div class="message-header">
+                              <h3>الإشعارات الواردة مؤخرا</h3>
+                            </div>
+                            <li class="g-flex-between gap-1">
+                              <div class="item-menu-right g-flex-center gap-3">
+                                <img src="assets/images/avatars/avatar (1).png" alt="">
+                                <h4>عمار الحمادة</h4>
+                                <h3 style="font-size: 12px;" class="text-primary">منذ دقيقتين</h3>
+
+                              </div>
+                              <div>
+                                <i class="fa-solid fa-bell"></i>
+                              </div>
+                            </li>
+                            <li class="g-flex-between gap-1">
+                              <div class="item-menu-right g-flex-center gap-3">
+                                <img src="assets/images/avatars/avatar (2).png" alt="">
+                                <h4>محمود الحمادة</h4>
+                                <h3 style="font-size: 12px;" class="text-primary">منذ ساعة</h3>
+
+                              </div>
+                              <div>
+                                <i class="fa-solid fa-bell "></i>
+                              </div>
+                            </li>
+                            <li class="g-flex-between gap-2">
+                              <div class="item-menu-right g-flex-center gap-3">
+                                <img src="assets/images/avatars/avatar (3).png" alt="">
+                                <h4>حسان الحمادة</h4>
+                                <h3 style="font-size: 12px;" class="text-warning">منذ يوم</h3>
+
+                              </div>
+                              <div>
+                                <i class="fa-solid fa-bell"></i>
+                              </div>
+                            </li>
+                            <li class="g-flex-between gap-5">
+                              <div class="item-menu-right g-flex-center gap-3">
+                                <img src="assets/images/avatars/avatar (4).png" alt="">
+                                <h4>مهند الحمادة</h4>
+                                <h3 style="font-size: 12px;" class="text-danger">منذ يومين</h3>
+                              </div>
+                              <div>
+                                <i class="fa-solid fa-bell "></i>
+                              </div>
+                            </li>
+                            
+                            
+                            <a href="#messenger.html">كافة الإشعارات</a>
+                          </ul>
+                        </div>
+                        
+                        <div class="messages-container-phone position-relative" id="messages-container-phone">
+                          <i class="fa-solid fa-phone fa-shake phone"></i>
+                          <ul class="messages-area messages-area-phone position-absolute text-center" id="messages-area-phone">
+                            <div class="message-header message-header-phone">
+                              <h3>الإتصالات الواردة مؤخرا</h3>
+                            </div>
+                            <li class="g-flex-between gap-1">
+                              <div class="item-menu-right g-flex-center gap-3">
+                                <img src="assets/images/avatars/avatar (1).png" alt="">
+                                <h4>عمار الحمادة</h4>
+                                <h3 style="font-size: 12px;" class="text-primary">منذ دقيقتين</h3>
+                              </div>
+                              <div>
+                                <i class="fa-solid fa-phone "></i>
+                              </div>
+                            </li>
+                            <li class="g-flex-between gap-1">
+                              <div class="item-menu-right g-flex-center gap-3">
+                                <img src="assets/images/avatars/avatar (1).png" alt="">
+                                <h4>محمود الحمادة</h4>
+                                <h3 style="font-size: 12px;" class="text-primary">منذ ساعة</h3>
+
+                              </div>
+                              <div>
+                                <i class="fa-solid fa-phone "></i>
+                              </div>
+                            </li>
+                            <li class="g-flex-between gap-2">
+                              <div class="item-menu-right g-flex-center gap-3">
+                                <img src="assets/images/avatars/avatar (1).png" alt="">
+                                <h4>حسان الحمادة</h4>
+                                <h3 style="font-size: 12px;" class="text-warning">منذ يوم</h3>
+
+                              </div>
+                              <div>
+                                <i class="fa-solid fa-phone"></i>
+                              </div>
+                            </li>
+                            <li class="g-flex-between gap-5">
+                              <div class="item-menu-right g-flex-center gap-3">
+                                <img src="assets/images/avatars/avatar (1).png" alt="">
+                                <h4>مهند الحمادة</h4>
+                                <h3 style="font-size: 12px;" class="text-danger">منذ يومين</h3>
+                              </div>
+                              <div>
+                                <i class="fa-solid fa-phone "></i>
+                              </div>
+                            </li>
+                            
+                            
+                            <a href="#messenger.html">كافة الإتصالات</a>
+                          </ul>
+                        </div>
+                        
+                        
+                        
+                    </div>
+
+                    <div class="avatar">
+                        <a href="profile-user.html"><img src="assets/images/avatar.png" width="50px" alt=""></a>
+                    </div>
+
+                    <a data-bs-toggle="offcanvas" href="#customer-online"><i class="fa-solid fa-bars-staggered active-user"></i></a>
+                    
+
+                </div>
+            
+            </header>
+        </nav>
+
+        <div class="sidebar" id="sidebar">
+            <div class="profile">
+                <img width="60px" src="assets/images/avatar.png" alt="">
+                <h3>غسان الحمادة</h3>
+
+            </div>
+            <ul class="ul-sidebar">
+
+              <li class="active mb-1">
+                    <i class="fa-solid fa-house-user fs-5"></i>
+                    <a href="index.html">الصفحة الرئيسية</a>
+                </li>
+                <li class="mb-1">
+                  <i class="fa-solid fa-blog fs-5"></i>
+                  <a href="blog.html">المدونة</a>
+                </li>
+                <li class="mb-1">
+                    <i class="fa-solid fa-pager fs-5"></i>
+                    <a href="pagelist.html">الصفحات</a>
+                </li>
+                <li class="mb-1">
+                    <i class="fa-brands fa-product-hunt fs-5"></i>
+                    <a href="products.html">المنتجات</a>
+                </li>
+                <li class="mb-1">
+                    <i class="fa-solid fa-layer-group fs-5"></i>
+                    <a href="category.html">التصنيفات</a>
+                </li>
+                <li class="mb-1">
+                    <i class="fa-solid fa-users fs-5"></i>
+                    <a href="customers.html">العملاء</a>
+                </li>
+                <li class="mb-1">
+                    <i class="fa-solid fa-bag-shopping fs-5"></i>
+                    <a href="orders.html">الطلبات</a>
+                </li>
+                <li class="mb-1">
+                    <i class="fa-solid fa-location-dot fs-5"></i>
+                    <a href="location.html">الموقع</a>
+                </li>
+                <li class="mb-1">
+                    <i class="fa-regular fa-credit-card fs-5"></i>
+                    <a href="payments.html">الدفعات</a>
+                </li>
+                
+                <li class="mb-1">
+                    <i class="fa-solid fa-user fs-5"></i>
+                    <a href="users.html">المستخدمين</a>
+                </li>
+                <li class="mb-1">
+                    <i class="fa-solid fa-gear fs-5"></i>
+                    <a href="setting.html">الإعدادات</a>
+                </li>
+                
+                
+                
+               
+            </ul>
+        </div>
+
+
+        <div class="content" id="content">
+
+
+            <div class="content-inner">
+                <div class="container-fluid">
+
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="stat statDay  g-flex-between p-3">
+                                <div class="info g-flex-center-dir-col">
+                                    <h3>ارباح يومية</h3>
+                                    <p>January   27, 202</p>
+                                    <h4>$50,640</h4>
+                                    <p>بما في ذلك  جميع التكاليف</p>
+                                </div>
+                                <div class="ifont">
+                                    <i class="fa-solid fa-hand-holding-dollar fw-1 fs-1"></i>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="col-md-4">
+                            <div class="stat statM  g-flex-between p-3">
+                                <div class="info g-flex-center-dir-col">
+                                    <h3>أرباح شهرية</h3>
+                                    <p>April  27, 2022</p>
+                                    <h4>$50,640
+                                    </h4>
+                                    <p>بما في ذلك  جميع التكاليف</p>
+                                </div>
+                                <div class="ifont">
+                                    <i class="fa-solid fa-dollar-sign fw-1 fs-1"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="stat statY g-flex-between p-3">
+                                <div class="info g-flex-center-dir-col">
+                                    <h3>أرباح سنوية</h3>
+                                    <p>September 27, 2022</p>
+                                    <h4>$95,000
+                                    </h4>
+                                    <p>بما في ذلك  جميع التكاليف</p>
+                                </div>
+                                <div class="ifont">
+                                    <i class="fa-solid fa-sack-dollar fw-1 fs-1"></i>
+                                   
+                                </div>
+                            </div>
+                        </div>
+                        <!-- <div class="col-md-3">
+                            <div class="stat statM  g-flex-between">
+                              <iframe src="https://timesprayer.com/widgets.php?frame=1&amp;lang=ar&amp;name=istamboul-istanbul&amp;sound=true&amp;avachang=true&amp;time=0&amp;fcolor=3B60E4&amp;tcolor=03cafd&amp;frcolor=3B60E4" style="border: none; overflow: hidden; width: 100%; height: 175px;"></iframe>
+                            </div>
+                        </div> -->
+                        
+                    </div>
+                    <!-- charts -->
+                    <div class="row">
+                        <div class="col col-md-6">
+                            <div class="card mt-3 p-3">
+                                <!-- <h4>متوسط البيع الشهري</h4> -->
+
+                                <div id="chart" class="p-3">
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col col-md-6">
+                            <div class="card mt-3 p-3">
+                                <!-- <h4>متوسط البيع السنوي</h4> -->
+
+                                <div id="chart1" class="p-3">
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <!-- recent products tabel -->
+                    <div class="row">
+                        <div class="col">
+                            <div class="card mt-2 p-3">
+                                <div class="row">
+                                    <div class="col">
+                                        <h3>المنتجات الحديثة</h3>
+                                        <!-- <button class="btn btn-primary">إضافة منتج جديد</button> -->
+                                        <a data-bs-toggle="modal" href="#add-product">
+                                          <div class="toollip btn btn-sm btn-primary">
+                                            إضافة منتج جديد
+                                            <span class="toollip-text" type="button">
+                                              إضغط من فضلك لإضافة منتج جديد
+                                           </span>
+                                          </div>
+                                        </a>
+                                    </div>
+                                </div>
+
+
+                                <table id="recent-pro-table" class="table table-hover table-striped display align-middle">
+                                    <thead>
+                                      <tr>
+                                        <th scope="col">#</th>
+                                        <th scope="col">صورة</th>
+                                        <th scope="col">أسم المنتج</th>
+                                        <th scope="col">السعر</th>
+                                        <th scope="col">الصنف</th>
+                                        <th scope="col">رمز التخزين التعريفي</th>
+                                        <th scope="col">الحالة</th>
+                                      </tr>
+                                    </thead>
+                                    <tbody>
+                                      <tr>
+                                        <th scope="row">1</th>
+                                        <td><img src="assets/images/products/1.webp" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>أجهزة كهربائية</td>
+                                        <td>PRO1001</td>
+                                        <td class="text-primary">نشر</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">2</th>
+                                        <td><img src="assets/images/products/2.webp" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>أجهزة إلكترونية</td>
+                                        <td>PRO1001</td>
+                                        <td class="text-secondary">مسودة</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">3</th>
+                                        <td><img src="assets/images/products/3.webp" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td> بطاريات</td>
+                                        <td>PRO1001</td>
+                                        <td class="text-primary">نشر</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">4</th>
+                                        <td><img src="assets/images/products/4.webp" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>طاقة بديلة</td>
+                                        <td>PRO1001</td>
+                                        <td class="text-primary">نشر</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">5</th>
+                                        <td><img src="assets/images/products/5.webp" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>عدة صيانة</td>
+                                        <td>PRO1001</td>
+                                        <td class="text-secondary">مسودة</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">6</th>
+                                        <td><img src="assets/images/products/6.webp" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>عناصر إلكترونية</td>
+                                        <td>PRO1001</td>
+                                        <td class="text-primary">نشر</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">7</th>
+                                        <td><img src="assets/images/products/7.webp" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>أجهزة كهربائية</td>
+                                        <td>PRO1001</td>
+                                        <td class="text-primary">نشر</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">8</th>
+                                        <td><img src="assets/images/products/8.avif" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>أجهزة إلكترونية</td>
+                                        <td>PRO1001</td>
+                                        <td class="text-secondary">مسودة</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">9</th>
+                                        <td><img src="assets/images/products/charger 20 a.webp" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>عناصر كهربائية</td>
+                                        <td>PRO1001</td>
+                                        <td class="text-primary">نشر</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">10</th>
+                                        <td><img src="assets/images/products/pro3-300x300.webp" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>أجهزة إلكترونية</td>
+                                        <td>PRO1001</td>
+                                        <td class="text-secondary">مسودة</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">11</th>
+                                        <td><img src="assets/images/products/ps-12v.jpg" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>عدة إلكترونية</td>
+                                        <td>PRO1001</td>
+                                        <td class="text-primary">نشر</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">12</th>
+                                        <td><img src="assets/images/products/ps-24v.jpg" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td> طاقة بديلة</td>
+                                        <td>PRO1001</td>
+                                        <td class="text-secondary">مسودة</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">13</th>
+                                        <td><img src="assets/images/products/ps-6192.jpg" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>أجهزة إلكترونية</td>
+                                        <td>PRO1001</td>
+                                        <td class="text-primary">نشر</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">14</th>
+                                        <td><img src="assets/images/products/ps.jfif" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>أجهزة إلكترونية</td>
+                                        <td>PRO1001</td>
+                                        <td class="text-secondary">مسودة</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">15</th>
+                                        <td><img src="assets/images/products/tool-main.jpg" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>أجهزة إلكترونية</td>
+                                        <td>PRO1001</td>
+                                        <td class="text-primary">نشر</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">16</th>
+                                        <td><img src="assets/images/products/tools-maintinance.jpg" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>أجهزة إلكترونية</td>
+                                        <td>PRO1001</td>
+                                        <td class="text-secondary">مسودة</td>
+                                      </tr>
+                                      
+                                      
+                                      
+                            
+                                    </tbody>
+                                </table>
+    
+                            </div>
+                        </div>
+                        
+                    </div>
+
+                    <!-- sell products tabel -->
+                     <div class="row">
+                        <div class="col">
+                            <div class="card mt-2 p-3">
+                                <div class="row">
+                                    <div class="col">
+                                        <h3>المنتجات الأفضل مبيعا</h3>
+                                        <!-- <button class="btn btn-primary">إضافة منتج جديد</button> -->
+                                        <a data-bs-toggle="modal" href="#add-product">
+                                          <div class="toollip mb-2">
+                                            إضافة منتج جديد
+                                            <span class="toollip-text">
+                                              إضغط من فضلك لإضافة منتج جديد
+                                           </span>
+                                          </div>
+                                        </a>
+                                    </div>
+                                </div>
+
+
+                                <table id="best-pro-table" class="table table-hover table-striped display align-middle">
+                                    <thead>
+                                      <tr>
+                                        <th scope="col">#</th>
+                                        <th scope="col">صورة</th>
+                                        <th scope="col">أسم المنتج</th>
+                                        <th scope="col">السعر</th>
+                                        <th scope="col">الطلبات</th>
+                                        <th scope="col">الربح</th>
+                                        <th scope="col">الحالة</th>
+                                      </tr>
+                                    </thead>
+                                    <tbody>
+                                      <tr>
+                                        <th scope="row">1</th>
+                                        <td><img src="assets/images/products/9 (1).png" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>50 طلب</td>
+                                        <td>الربح</td>
+                                        <td class="text-success">تم التوصيل</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">2</th>
+                                        <td><img src="assets/images/products/9 (2).png" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>50 طلب</td>
+                                        <td>الربح</td>
+                                        <td class="text-warning">معلق</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">3</th>
+                                        <td><img src="assets/images/products/9 (3).png" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>50 طلب</td>
+                                        <td>الربح</td>
+                                        <td class="text-primary">قيد التسليم</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">4</th>
+                                        <td><img src="assets/images/products/9 (4).png" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>50 طلب</td>
+                                        <td>الربح</td>
+                                        <td class="text-warning">معلق</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">5</th>
+                                        <td><img src="assets/images/products/9 (5).png" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>50 طلب</td>
+                                        <td>الربح</td>
+                                        <td class="text-success">تم التوصيل</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">6</th>
+                                        <td><img src="assets/images/products/1500-شمسي-01-300x300.webp" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>50 طلب</td>
+                                        <td>الربح</td>
+                                        <td class="text-warning">معلق</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">7</th>
+                                        <td><img src="assets/images/products/18-180524_gws-15-125-ciep-hd-png-download.png" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>50 طلب</td>
+                                        <td>الربح</td>
+                                        <td class="text-primary">قيد التسليم</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">8</th>
+                                        <td><img src="assets/images/products/2.webp" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>50 طلب</td>
+                                        <td>الربح</td>
+                                        <td class="text-warning">معلق</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">9</th>
+                                        <td><img src="assets/images/products/3.webp" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>50 طلب</td>
+                                        <td>الربح</td>
+                                        <td class="text-primary">قيد التسليم</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">10</th>
+                                        <td><img src="assets/images/products/4.webp" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>50 طلب</td>
+                                        <td>الربح</td>
+                                        <td class="text-success">تم التوصيل</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">11</th>
+                                        <td><img src="assets/images/products/5.webp" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>50 طلب</td>
+                                        <td>الربح</td>
+                                        <td class="text-warning">معلق</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">12</th>
+                                        <td><img src="assets/images/products/6.webp" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>50 طلب</td>
+                                        <td>الربح</td>
+                                        <td class="text-primary">قيد التسليم</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">13</th>
+                                        <td><img src="assets/images/products/8.avif" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>50 طلب</td>
+                                        <td>الربح</td>
+                                        <td class="text-success">تم التوصيل</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">14</th>
+                                        <td><img src="assets/images/products/9 (4).png" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>50 طلب</td>
+                                        <td>الربح</td>
+                                        <td class="text-success">تم التوصيل</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">15</th>
+                                        <td><img src="assets/images/products/9 (2).png" width="40px" alt=""></td>
+                                        <td>avatar1</td>
+                                        <td>500$</td>
+                                        <td>50 طلب</td>
+                                        <td>الربح</td>
+                                        <td class="text-primary">قيد التسليم</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">16</th>
+                                        <td><img src="assets/images/products/9 (3).png" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>50 طلب</td>
+                                        <td>الربح</td>
+                                        <td class="text-success">تم التوصيل</td>
+                                      </tr>
+                                      <tr>
+                                        <th scope="row">17</th>
+                                        <td><img src="assets/images/products/tool-main.jpg" width="40px" alt=""></td>
+                                        <td>avatar</td>
+                                        <td>500$</td>
+                                        <td>50 طلب</td>
+                                        <td>الربح</td>
+                                        <td class="text-success">تم التوصيل</td>
+                                      </tr>
+                                      
+                                      
+                                   
+                                    </tbody>
+                                </table>
+    
+                            </div>
+                        </div>
+                        
+                    </div>
+
+                    <!-- footer copyRight -->
+                    <div class="row">
+                        <div class="col col-md-12">
+                            <div class="card my-2 pt-2">
+                                <p class="text-center">جميع الحقوق محفوظة بواسطة جوجل<span>&copy</span></p>
+
+                            </div>
+                        </div>
+                       
+                    </div>
+                </div>
+            
+            
+            </div>
+
+        </div>
+
+
+
+
+<!-- add product -->
+<div class="modal fade" id="add-product" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">إضافة منتج جديد</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+          <form>
+              <div class="row">
+                  <div class="col-md-2">
+                      <label  class="form-label">رقم المنتج</label>
+                      <input type="text" class="form-control" placeholder="#">
+                  </div>
+                  <div class="mb-2 col-md-5">
+                    <label  class="form-label">أسم المنتج</label>
+                    <input type="text" class="form-control" placeholder="أدخل أسم العميل">
+                  </div>
+                  <div class="mb-2 col-md-5">
+                      <label  class="form-label">أيميل العميل</label>
+                      <input type="email" class="form-control text-start" placeholder="أدخل إيميل العميل">
+                  </div>
+              </div>
+              <div class="row">
+                  <div class="mb-2 col-md-6">
+                      <label  class="form-label">كلمة السر</label>
+                      <input type="password" class="form-control" placeholder="أدخل  كلمة السر">
+                    </div>
+                  <div class="mb-2 col-md-6">
+                      <label  class="form-label">رقم الهاتف</label>
+                      <input type="text" class="form-control" placeholder="أدخل الهاتف">
+                  </div>
+              </div>
+              
+
+              <div class="mb-2">
+                <label  class="form-label">تاريخ الميلاد</label>
+                <input type="text" class="form-control" placeholder="أدخل  تاريخ الميلاد">
+              </div>
+              <div class="row">
+                  <div class="mb-2 col-md-3">
+                      <label  class="form-label">الدولة</label>
+                      <input type="text" class="form-control" placeholder="أدخل أسم الدولة">
+                    </div>
+                  <div class="mb-2 col-md-3">
+                    <label  class="form-label">المدينة</label>
+                    <input type="text" class="form-control" placeholder="أدخل أسم المدينة">
+                  </div>
+                  <div class="mb-2 col-md-3">
+                    <label  class="form-label">الولاية</label>
+                    <input type="text" class="form-control" placeholder="أدخل أسم الولاية">
+                  </div>
+                  <div class="mb-2 col-md-3">
+                    <label  class="form-label">الرمز البريدي</label>
+                    <input type="text" class="form-control" placeholder="أدخل الرمز البريدي ">
+                  </div>
+
+              </div>
+              <div class="mb-2">
+                  <label  class="form-label">التفاصيل</label>
+                  <textarea class="form-control" name="" id="" cols="30" rows="3"></textarea>
+              </div>
+              <div class="mb-2">
+                  <label for="formFile" class="form-label">تحميل صورة العميل</label>
+                  <input class="form-control" type="file" id="formFile">
+              </div>                  
+                
+          </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">إغلاق</button>
+        <button type="button" class="btn btn-primary">حفظ التغيرات</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!--end add product -->
+
+<!-- edit product -->
+<div class="modal fade" id="edit-product" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">تعديل معلومات العميل</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+          <form>
+              <div class="row">
+                  <div class="mb-3 col-2">
+                      <label  class="form-label">رقم العميل</label>
+                      <input type="text" class="form-control" placeholder="#">
+                    </div>
+                  <div class="mb-3 col">
+                    <label  class="form-label">أسم العميل</label>
+                    <input type="text" class="form-control" placeholder="أدخل أسم العميل">
+                  </div>
+                  <div class="mb-3 col">
+                      <label  class="form-label">أيميل العميل</label>
+                      <input type="email" class="form-control text-start" placeholder="أدخل إيميل العميل">
+                    </div>
+              </div>
+              <div class="row">
+                  <div class="mb-3 col">
+                      <label  class="form-label">كلمة السر</label>
+                      <input type="password" class="form-control" placeholder="أدخل  كلمة السر">
+                    </div>
+                  <div class="mb-3 col">
+                      <label  class="form-label">رقم الهاتف</label>
+                      <input type="text" class="form-control" placeholder="أدخل الهاتف">
+                  </div>
+              </div>
+              
+
+              <div class="mb-3">
+                <label  class="form-label">تاريخ الميلاد</label>
+                <input type="text" class="form-control" placeholder="أدخل  تاريخ الميلاد">
+              </div>
+              <div class="row">
+                  <div class="mb-3 col">
+                      <label  class="form-label">الدولة</label>
+                      <input type="text" class="form-control" placeholder="أدخل أسم الدولة">
+                    </div>
+                  <div class="mb-3 col">
+                    <label  class="form-label">المدينة</label>
+                    <input type="text" class="form-control" placeholder="أدخل أسم المدينة">
+                  </div>
+                  <div class="mb-3 col">
+                    <label  class="form-label">الولاية</label>
+                    <input type="text" class="form-control" placeholder="أدخل أسم الولاية">
+                  </div>
+                  <div class="mb-3 col">
+                    <label  class="form-label">الرمز البريدي</label>
+                    <input type="text" class="form-control" placeholder="أدخل الرمز البريدي ">
+                  </div>
+
+              </div>
+              <div class="mb-3">
+                  <label  class="form-label">التفاصيل</label>
+                  <textarea class="form-control" name="" id="" cols="30" rows="3"></textarea>
+              </div>
+              <div class="mb-3">
+                  <label for="formFile" class="form-label">أختر صورة</label>
+                  <input class="form-control" type="file" id="formFile">
+              </div>                  
+                
+          </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">إغلاق</button>
+        <button type="button" class="btn btn-primary">تعديل المعلومات</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!--  end edit product -->
+
+<!-- delete product -->
+<div class="modal fade" id="delete-product" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">حذف معلومات العميل </h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+          <form action="">
+              <div class="alert alert-danger"> 
+                  هل تريد بالفعل حذف معلومات العميل
+              </div>
+          </form>
+         
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">إغلاق</button>
+        <button type="button" class="btn btn-primary">حذف معلومات العميل</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!--end delete customer -->
+
+    <!-- offcanvas online customers -->
+   
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="customer-online" aria-labelledby="offcanvasExampleLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasExampleLabel">العملاء النشطين</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <div class="alert alert-success">
+          قائمة بالعملاء النشطين على الموقع
+        </div>
+
+        <div class="customers-online g-flex-between gap-1 p-2 mb-1">
+          <div class="avatar-info g-flex-center-dir-col position-relative pag-1">
+            <div style="width:10px; height:10px;top: 0;right:10px;" class="spinner-grow text-success position-absolute" role="status">
+              <span class="visually-hidden"></span>
+            </div>
+            <img src="assets/images/avatar.png" alt="">
+            <h4>غسان الحمادة</h4>
+          </div>
+
+          <div class="contact-info g-flex-between gap-3">
+            <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+            <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+          </div>
+
+        </div>
+        <div class="customers-online g-flex-between gap-1 p-2 mb-1">
+          <div class="avatar-info g-flex-center-dir-col position-relative pag-1">
+            <div style="width:10px; height:10px;top: 0;right:10px;" class="spinner-grow text-success position-absolute" role="status">
+              <span class="visually-hidden"></span>
+            </div>
+            <img src="assets/images/avatars/avatar (1).png" alt="">
+            <h4>حسام الحمادة</h4>
+          </div>
+
+          <div class="contact-info g-flex-between gap-3">
+            <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+            <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+          </div>
+
+        </div>
+        <div class="customers-online g-flex-between gap-1 p-2 mb-1">
+          <div class="avatar-info g-flex-center-dir-col position-relative pag-1">
+            <div style="width:10px; height:10px;top: 0;right:10px;" class="spinner-grow text-success position-absolute" role="status">
+              <span class="visually-hidden"></span>
+            </div>
+            <img src="assets/images/avatars/avatar (2).png" alt="">
+            <h4>عمار الحمادة</h4>
+          </div>
+
+          <div class="contact-info g-flex-between gap-3">
+            <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+            <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+          </div>
+
+        </div>
+        <div class="customers-online g-flex-between gap-1 p-2 mb-1">
+          <div class="avatar-info g-flex-center-dir-col position-relative pag-1">
+            <div style="width:10px; height:10px;top: 0;right:10px;" class="spinner-grow text-success position-absolute" role="status">
+              <span class="visually-hidden"></span>
+            </div>
+            <img src="assets/images/avatars/avatar (3).png" alt="">
+            <h4>عماد الحمادة</h4>
+          </div>
+
+          <div class="contact-info g-flex-between gap-3">
+            <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+            <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+          </div>
+
+        </div>
+        <div class="customers-online g-flex-between gap-1 p-2 mb-1">
+          <div class="avatar-info g-flex-center-dir-col position-relative pag-1">
+            <div style="width:10px; height:10px;top: 0;right:10px;" class="spinner-grow text-success position-absolute" role="status">
+              <span class="visually-hidden"></span>
+            </div>
+            <img src="assets/images/avatars/avatar (4).png" alt="">
+            <h4>محمود الحمادة</h4>
+          </div>
+
+          <div class="contact-info g-flex-between gap-3">
+            <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+            <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+    <!-- offcanvas online customers -->
+
+
+    <script src="assets/js/msg.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <script src="assets/js/datatables.js"></script>
+    <script src="assets/js/dtable.js"></script>
+    <script src="assets/js/charts.js"></script>
+    <script src="assets/js/bs.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
